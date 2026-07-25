@@ -5,6 +5,6 @@
     "@tensorflow/tfjs-backend-webgl": "^4.21.0",
     "@tensorflow/tfjs-converter": "^4.21.0",
     "@tensorflow/tfjs-core": "^4.21.0",
-    "colorthief": "^2.6.0"
+    "colorthief": "^3.4.0"
   }
 }
